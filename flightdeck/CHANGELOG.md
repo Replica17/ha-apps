@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.0
+
+Every project now has a Features tab: one list of what the product does, with each feature as not started, in progress, built or done. Filter by status, search by text, and see percentages for the whole list and for features split into steps. Work on an open pull request shows before it is merged.
+
+The list lives in FEATURES.md in the project. The Flightdeck kit 2.7.0 adds that file, /plan writes it and /deliver keeps it up to date. A feature is done only when it works, is merged and its milestones are accepted. A project without the file says so.
+
+There are no new permissions and no data migration.
+
 ## 0.6.0
 
 Flightdeck now shows the local test results that pull requests report: outcome, tested commit, and every check with its start and duration. It compares the tested files with the latest commit, so an old result never counts for newer code. Results are always labelled self-reported, and an unclear one is never shown as passed.
