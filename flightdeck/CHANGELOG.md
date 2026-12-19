@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0
+
+The Overview now shows what is waiting on you and what needs a look: approvals, merges, acceptance, failing checks, and work that has gone quiet. Each item gives the cause, the reason and the next step, and says whether it is Confirmed or Suspected.
+
+A short line tells you if everything could be checked, or if something is out of date, incomplete or unknown. Deployment and drift are not checked yet, so it says "incomplete" for now.
+
 ## 0.2.1
 
 Test connection in Settings now also refreshes the list of repositories, so ones you just added to the token appear right away. Settings also tells you when a token can't read any private repository.
