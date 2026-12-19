@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.14.1
+
+The browser tab and the home screen of a phone now show the Flightdeck icon. Before, they got no icon at all.
+
 ## 0.14.0
 
 Progress now counts only what is proven. A criterion counts when it is in the scope you approved, it is ticked, and a passing test covers it, or when you accepted the milestone. What doesn't count is named with the reason, so some projects show a lower number than before.
