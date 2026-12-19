@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.10.0
+
+Designs made as pictures, for example in ChatGPT or Codex, now have a place. A project lists them in its repository, and Flightdeck shows each one on the feature it belongs to and on the milestone, next to the built screen, with a large view of both. It compares nothing itself: that stays a comparison by eye.
+
+A milestone can name its screens. Flightdeck then says how many of the required pictures exist, which are still drafts and which are missing. By default every main screen needs iPhone and desktop in light mode plus empty, loading and error, and every dialog needs one. Dark mode, iPad and rare states are optional, and each project can change that.
+
+Features can be grouped and filtered by product area, and decisions by six types. Settings now says "GitHub API limit", because that number is about GitHub and not about Claude or Codex.
+
+The Flightdeck kit 2.10.0 brings the rules behind this. Projects without these files look as before. Pictures are read with the existing read-only token and are not stored on Home Assistant. There are no new permissions and no data migration.
+
 ## 0.9.0
 
 Flightdeck now shows whether a project sticks to its plan. The Overview and every project page show how far version 1 is in percent, counting only finished and accepted Must features, next to how much the scope grew since it was approved. The Summary adds the goal, the feature budget, the success measure and the time set for it.
