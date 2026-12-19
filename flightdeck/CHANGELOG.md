@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13.0
+
+Flightdeck has its own icon, an airplane seen from above, in Home Assistant, the browser tab and on the home screen of a phone.
+
+Each project can now keep a list of its brand and listing: icon, logo, store text and screenshots, and for the projects that need it what the App Store asks and sounds. Flightdeck shows under Delivery, in Design and key journeys, what is there and what is missing.
+
 ## 0.12.2
 
 Tapping a message about one thing now opens that thing. A message about several things, a digest and the test message open the Overview. Before, a tap opened the page you had open last.
