@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.1
+
+The Roadmap tab now says correctly why no milestone is active: the last one is accepted, or the roadmap has no milestones with an ID such as M3. Before, it wrongly said that STATUS.md names no milestone.
+
+There are no new permissions and no data migration.
+
 ## 0.5.0
 
 Flightdeck now warns when work moves away from the approved plan: criteria changed after the approval, excluded files touched, a pull request without an approval, several open pull requests, too many review rounds or failed runs, many commits without progress, and a STATUS.md or roadmap that no longer fits GitHub. Each warning says what was approved, what is there now and what to do next.
