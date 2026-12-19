@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.11.2
+
+Warnings on the Overview now mean that something is wrong.
+
+- An open question says "Open question" instead of "Suspected".
+- Checks that never started say "Not tested" instead of a red cross and "Confirmed".
+- "Incomplete" only shows when something could not be read. A project without test results says so on its own page. "All clear" still never shows while a project is untested.
+
 ## 0.11.1
 
 A design audit went over every screen on iPhone and desktop, light and dark. This release fixes what was clear.
