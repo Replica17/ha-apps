@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.0
+
+Flightdeck now shows whether a project sticks to its plan. The Overview and every project page show how far version 1 is in percent, counting only finished and accepted Must features, next to how much the scope grew since it was approved. The Summary adds the goal, the feature budget, the success measure and the time set for it.
+
+Features show their priority, reason, size against the size they really took, and what they need first. The Roadmap has Now, Next and Later and the parked ideas. Under Delivery you see whether the screens still match the approved design and whether each key journey has a test. Broken plan rules, a skipped prerequisite, used-up time and unapproved design changes appear under Needs a look.
+
+The Flightdeck kit 2.9.0 brings the rules behind this: one milestone at a time, a feature budget, and no change to the version without a recorded decision. Projects without these files look as before. There are no new permissions and no data migration.
+
 ## 0.8.0
 
 Every project now has a Decisions tab. It shows the decisions that wait on you apart from the ones already made, each with its date, its reason and links to the milestones and features it affects. Approvals and merges that wait on you are there too, and you can search the list. An open decision also shows on the Overview, marked as suspected because an agent wrote it.
