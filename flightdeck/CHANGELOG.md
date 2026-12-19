@@ -1,0 +1,5 @@
+# Changelog
+
+## 0.1.0
+
+First release: a dashboard skeleton with simulated demo projects. It opens in the Home Assistant sidebar through Ingress, follows the light or dark theme, and writes a database snapshot before each Home Assistant backup. Real project data comes in a later version.
