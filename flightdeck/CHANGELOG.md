@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.0
+
+Every project now has a Decisions tab. It shows the decisions that wait on you apart from the ones already made, each with its date, its reason and links to the milestones and features it affects. Approvals and merges that wait on you are there too, and you can search the list. An open decision also shows on the Overview, marked as suspected because an agent wrote it.
+
+The tab reads DECISIONS.md in the forms projects already use, also without the Flightdeck kit. A missing or unreadable file is explained. In the Features tab, a feature now links to its design when the repository holds it.
+
+The Flightdeck kit 2.8.0 says how to write a decision that still waits for an answer. There are no new permissions and no data migration.
+
 ## 0.7.0
 
 Every project now has a Features tab: one list of what the product does, with each feature as not started, in progress, built or done. Filter by status, search by text, and see percentages for the whole list and for features split into steps. Work on an open pull request shows before it is merged.
