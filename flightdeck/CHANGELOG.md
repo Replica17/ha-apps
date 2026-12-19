@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.1
+
+Each message to your phone is now also in Home Assistant's notifications, with a link to Flightdeck. You can read it there after the one on the lock screen is gone.
+
+It stays until you dismiss it or Home Assistant restarts. Every user of your Home Assistant can see it.
+
 ## 0.12.0
 
 Flightdeck can now send a message to your phone when something new waits on you.

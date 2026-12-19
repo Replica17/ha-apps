@@ -1,5 +1,5 @@
 name: Flightdeck
-version: "0.12.0"
+version: "0.12.1"
 slug: flightdeck
 description: Oversight of your software projects, read from GitHub
 arch:
@@ -11,7 +11,7 @@ startup: application
 boot: auto
 init: false
 # Reads the one entity chosen per project as its running version, and sends messages to the phone chosen in
-# Settings. Home Assistant has no narrower variant.
+# Settings, with a copy in Home Assistant's notifications. Home Assistant has no narrower variant.
 homeassistant_api: true
 ingress: true
 ingress_port: 8099

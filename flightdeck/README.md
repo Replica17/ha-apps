@@ -27,7 +27,8 @@ release, tag or deployment, a version address, a Home Assistant entity, or this 
 
 For the entity source and for messages, this app has access to the Home Assistant API. Home Assistant
 offers no narrower permission. Flightdeck reads the entities and the person you choose, and the lists
-of phones and people to choose from. The only action it calls is a message to the phone you chose.
+of phones and people to choose from. The only actions it calls are a message to the phone you chose
+and a copy of it in Home Assistant's own notifications.
 
 ## Messages on your phone
 
@@ -37,6 +38,8 @@ In Settings, choose a phone that uses the Home Assistant app and save. Nothing i
   one message if it still waits. The same thing is never sent twice.
 - A digest can come every day, or when you are home after 2 days or more. It says what waits and what
   was merged, and is left out when nothing is new.
+- Each message is also in Home Assistant's notifications, with a link to Flightdeck, until you dismiss
+  it or Home Assistant restarts. Every user of your Home Assistant can see it there.
 - Nothing comes during the quiet hours. What still waits after them comes in one message.
 - A message names the project and what it needs. It never holds text from a repository.
 
