@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.0
+
+Flightdeck can now check which version of a project is really running. In a project's own Settings, choose where to look: a GitHub release, tag or deployment, a version address, a Home Assistant entity, or this app itself. Flightdeck compares that with the expected version every 15 minutes, and lists a difference, a failed deployment or an unreachable service under Needs a look.
+
+GitHub checks that never started, for example because of a billing limit, now show as "Never started" instead of "Failing".
+
+This version asks for access to the Home Assistant API. Flightdeck uses it only to read the entities you choose as a version source, and only if you choose one.
+
 ## 0.3.0
 
 The Overview now shows what is waiting on you and what needs a look: approvals, merges, acceptance, failing checks, and work that has gone quiet. Each item gives the cause, the reason and the next step, and says whether it is Confirmed or Suspected.

@@ -19,6 +19,14 @@ stored encrypted and is never shown again. You can replace or remove it without 
 projects. Active projects sync every 5 minutes and paused ones every 6 hours. Archived and
 completed projects sync only when you check them.
 
+## Check what is running
+
+In a project's own Settings you can choose where Flightdeck finds the deployed version: a GitHub
+release, tag or deployment, a version address, a Home Assistant entity, or this app itself. Every
+15 minutes Flightdeck compares the running version with the expected one. It keeps only the version.
+
+For the entity source, this app has access to the Home Assistant API. Home Assistant offers no
+read-only variant of that permission. Flightdeck only reads the state of the entities you choose.
 
 Backups: Flightdeck writes a consistent database snapshot before each Home Assistant backup.
 Password-protect your backups, because they include the encrypted GitHub token and its key.
