@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.16.0
+
+A project now explains itself, and a new project starts with a plan.
+
+- Context, a new section at the end of Summary, has what the project is, its own rules, its files and the resume prompt.
+- "New project", next to the title of the project list, turns your answers into a start prompt for Claude Code.
+- A repository that doesn't use Flightdeck yet can be started from its own page.
+
 ## 0.15.0
 
 A project now has five tabs instead of seven, and all of them fit on an iPhone.
