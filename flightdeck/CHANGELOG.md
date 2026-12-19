@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.11.1
+
+A design audit went over every screen on iPhone and desktop, light and dark. This release fixes what was clear.
+
+- Icons on green and orange are easy to see in dark mode.
+- Tabs, back links and rows are easier to tap on the iPhone.
+- "Waiting on you" has shorter titles, and the sheet no longer repeats them.
+- Checks read "Passed" and "Never started" instead of GitHub's own words, and dates look the same everywhere.
+- A page that can't load says what happens next.
+- Before you stop following a project, Flightdeck says that its settings are deleted.
+
+There are no new permissions and no data migration.
+
 ## 0.11.0
 
 Every project now starts its design from two short texts: a taste profile, which says how the apps should look and feel, and a writing style guide, which says how they talk. Both come with the Flightdeck kit 2.11.0 and are drafts until they are reviewed.
