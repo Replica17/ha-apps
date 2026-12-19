@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.17.0
+
+Three changes in one release: a fuller start for new projects, release history, and a reminder for missing design pictures.
+
+- "New project" also asks who uses it, what it must do, which ideas can wait and which apps you like. The start prompt puts those answers into the project's own files and asks Claude Code to say where the brief is weak. It no longer asks for an amount of time.
+- Releases, a new section in Delivery, shows what each version brought: its notes, the features it shipped and where it runs.
+- "Renders needed" appears under Waiting on you when a planned milestone has screens without their pictures. The milestone page has one prompt per screen to copy.
+
 ## 0.16.0
 
 A project now explains itself, and a new project starts with a plan.
