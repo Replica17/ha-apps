@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.11.0
+
+Every project now starts its design from two short texts: a taste profile, which says how the apps should look and feel, and a writing style guide, which says how they talk. Both come with the Flightdeck kit 2.11.0 and are drafts until they are reviewed.
+
+Flightdeck shows them under Delivery, in "Design and key journeys": whether each one is a draft, its principles, and a link to the file. If a text can't be read, it says why.
+
+Projects without these files look as before. There are no new permissions and no data migration.
+
 ## 0.10.0
 
 Designs made as pictures, for example in ChatGPT or Codex, now have a place. A project lists them in its repository, and Flightdeck shows each one on the feature it belongs to and on the milestone, next to the built screen, with a large view of both. It compares nothing itself: that stays a comparison by eye.
