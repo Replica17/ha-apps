@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+Refreshing inside Home Assistant now keeps the project you had open. Flightdeck shows "Reconnect GitHub" when a restored backup is missing the key for the saved token.
+
 ## 0.1.1
 
 Maintenance release to test updating and rolling back. No visible changes.
