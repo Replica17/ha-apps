@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.15.0
+
+A project now has five tabs instead of seven, and all of them fit on an iPhone.
+
+- Recent activity is a folded list at the end of Delivery. Old links to it still work.
+- Project settings open from a link next to "Check now".
+
 ## 0.14.1
 
 The browser tab and the home screen of a phone now show the Flightdeck icon. Before, they got no icon at all.
