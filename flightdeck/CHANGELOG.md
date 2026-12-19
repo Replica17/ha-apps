@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.0
+
+Flightdeck now warns when work moves away from the approved plan: criteria changed after the approval, excluded files touched, a pull request without an approval, several open pull requests, too many review rounds or failed runs, many commits without progress, and a STATUS.md or roadmap that no longer fits GitHub. Each warning says what was approved, what is there now and what to do next.
+
+Every milestone page compares approved with actual. In a project's own Settings you can change the thresholds or reset them. Missing evidence shows as unavailable, never as passing.
+
+There are no new permissions and no data migration.
+
 ## 0.4.0
 
 Flightdeck can now check which version of a project is really running. In a project's own Settings, choose where to look: a GitHub release, tag or deployment, a version address, a Home Assistant entity, or this app itself. Flightdeck compares that with the expected version every 15 minutes, and lists a difference, a failed deployment or an unreachable service under Needs a look.
