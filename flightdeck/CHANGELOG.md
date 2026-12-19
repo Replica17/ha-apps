@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.0
+
+Flightdeck now shows the local test results that pull requests report: outcome, tested commit, and every check with its start and duration. It compares the tested files with the latest commit, so an old result never counts for newer code. Results are always labelled self-reported, and an unclear one is never shown as passed.
+
+The Overview no longer calls a project untested when its local checks passed on the current files. Failed local checks appear under "Needs a look".
+
+There are no new permissions and no data migration.
+
 ## 0.5.1
 
 The Roadmap tab now says correctly why no milestone is active: the last one is accepted, or the roadmap has no milestones with an ID such as M3. Before, it wrongly said that STATUS.md names no milestone.
