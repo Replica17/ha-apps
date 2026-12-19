@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.2
+
+Tapping a message about one thing now opens that thing. A message about several things, a digest and the test message open the Overview. Before, a tap opened the page you had open last.
+
 ## 0.12.1
 
 Each message to your phone is now also in Home Assistant's notifications, with a link to Flightdeck. You can read it there after the one on the lock screen is gone.

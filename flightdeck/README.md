@@ -40,6 +40,7 @@ In Settings, choose a phone that uses the Home Assistant app and save. Nothing i
   was merged, and is left out when nothing is new.
 - Each message is also in Home Assistant's notifications, with a link to Flightdeck, until you dismiss
   it or Home Assistant restarts. Every user of your Home Assistant can see it there.
+- Tapping a message about one thing opens that thing. Any other message opens the Overview.
 - Nothing comes during the quiet hours. What still waits after them comes in one message.
 - A message names the project and what it needs. It never holds text from a repository.
 
