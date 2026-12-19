@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.12.0
+
+Flightdeck can now send a message to your phone when something new waits on you.
+
+- Choose your phone in Settings, under Notifications. Nothing is sent before you do. Send a test message to try it.
+- One message for an approval, a pull request ready to merge, a milestone to accept, an open question or a token problem. Each is sent once, and what is dealt with within a few minutes is not sent.
+- Quiet hours, from 22:00 to 07:00 unless you change them. What starts waiting then comes after them, in one message.
+- A digest of what waits and what was merged, every day or when you are home again after 2 days or more.
+- Messages name projects, milestones and pull requests, never text from a repository. Tapping one opens Flightdeck.
+
 ## 0.11.2
 
 Warnings on the Overview now mean that something is wrong.

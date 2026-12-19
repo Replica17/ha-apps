@@ -25,8 +25,20 @@ In a project's own Settings you can choose where Flightdeck finds the deployed v
 release, tag or deployment, a version address, a Home Assistant entity, or this app itself. Every
 15 minutes Flightdeck compares the running version with the expected one. It keeps only the version.
 
-For the entity source, this app has access to the Home Assistant API. Home Assistant offers no
-read-only variant of that permission. Flightdeck only reads the state of the entities you choose.
+For the entity source and for messages, this app has access to the Home Assistant API. Home Assistant
+offers no narrower permission. Flightdeck reads the entities and the person you choose, and the lists
+of phones and people to choose from. The only action it calls is a message to the phone you chose.
+
+## Messages on your phone
+
+In Settings, choose a phone that uses the Home Assistant app and save. Nothing is sent before that.
+
+- When something new waits on you, Flightdeck waits a few minutes, reads the project again and sends
+  one message if it still waits. The same thing is never sent twice.
+- A digest can come every day, or when you are home after 2 days or more. It says what waits and what
+  was merged, and is left out when nothing is new.
+- Nothing comes during the quiet hours. What still waits after them comes in one message.
+- A message names the project and what it needs. It never holds text from a repository.
 
 Backups: Flightdeck writes a consistent database snapshot before each Home Assistant backup.
 Password-protect your backups, because they include the encrypted GitHub token and its key.
