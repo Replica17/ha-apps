@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+Test connection in Settings now also refreshes the list of repositories, so ones you just added to the token appear right away. Settings also tells you when a token can't read any private repository.
+
 ## 0.2.0
 
 Flightdeck can now show your real GitHub projects. In Settings, add a fine-grained read-only token and choose which repositories to follow. Each project gets a summary, roadmap, delivery and activity view, plus a resume prompt to copy. Stale data stays visible and is marked with its age. The token is stored encrypted and is never shown again.
