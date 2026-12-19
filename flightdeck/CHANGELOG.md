@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0
+
+Flightdeck can now show your real GitHub projects. In Settings, add a fine-grained read-only token and choose which repositories to follow. Each project gets a summary, roadmap, delivery and activity view, plus a resume prompt to copy. Stale data stays visible and is marked with its age. The token is stored encrypted and is never shown again.
+
+Take a backup before updating, so you can go back to 0.1.2. This update changes the database.
+
 ## 0.1.2
 
 Refreshing inside Home Assistant now keeps the project you had open. Flightdeck shows "Reconnect GitHub" when a restored backup is missing the key for the saved token.
