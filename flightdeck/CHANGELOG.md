@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.0
+
+Progress now counts only what is proven. A criterion counts when it is in the scope you approved, it is ticked, and a passing test covers it, or when you accepted the milestone. What doesn't count is named with the reason, so some projects show a lower number than before.
+
+Press Cmd K, Ctrl K or / to find a project from any page. Sheets have their approved colors in dark mode, and pages on the phone start a little higher.
+
 ## 0.13.0
 
 Flightdeck has its own icon, an airplane seen from above, in Home Assistant, the browser tab and on the home screen of a phone.
