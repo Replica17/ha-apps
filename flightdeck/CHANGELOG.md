@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.18.0
+
+Two new sections and a smarter use of your allowance.
+
+- Bugs, a new section in Features, lists the open GitHub issues labelled "bug", the most severe first, with their age and the feature they affect. A feature with an open bug names it on its own row. Other open issues are folded below.
+- Usage, a new section in Summary, shows what is left of the Claude and Codex allowance, when it resets, and how much of the work went to this project. It appears once your Mac has sent its first numbers.
+- The kit can now say whether a big job or a review fits in the allowance that is left, or has to wait for a reset.
+
 ## 0.17.0
 
 Three changes in one release: a fuller start for new projects, release history, and a reminder for missing design pictures.
