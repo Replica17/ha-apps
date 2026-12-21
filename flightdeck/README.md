@@ -77,9 +77,10 @@ no audit by itself: tell Claude to run `/design-review audit`.
 ## Security scans
 
 Each pull request of a project with the kit reports a secret scan and a dependency scan among its local
-checks. When the newest merged one reports no passed scans, or the newest scan is more than 30 days old,
-"Security not checked" shows under "Needs a look" for that project. Flightdeck runs no scan itself, and
-paused, completed and archived projects show nothing.
+checks. When the newest merged one reports no passed scans, or the newest scan ran more than 30 days ago
+(by the time in its row, else when its pull request was opened), "Security not checked" shows under
+"Needs a look" for that project. An open pull request without passed scans is not offered for a merge.
+Flightdeck runs no scan itself, and paused, completed and archived projects show nothing.
 
 ## Messages on your phone
 
@@ -91,9 +92,11 @@ In Settings, choose a phone that uses the Home Assistant app and save. Nothing i
   that your Mac sends, and follows the same choice as the other messages.
 - A digest can come every day, or when you are home after 2 days or more. It says what waits and what
   was merged, and is left out when nothing is new. What was sent already is not new. A project that could
-  not be read is named, and what it merged meanwhile comes in the next digest.
-- What already waits when you switch messages on is no news: Flightdeck reads GitHub first. A merge whose
-  checks could not be read is shown in Flightdeck but not sent.
+  not be read is named, and what it merged meanwhile comes in the next digest, for that project only. The
+  digest for coming home is tried again each hour until every project could be read.
+- What already waits when you switch messages on is no news: Flightdeck reads GitHub first, and a project it
+  could not read then sends nothing old once it is read. A merge whose checks could not be read is shown in
+  Flightdeck but not sent, also not in a digest.
 - Each message is also in Home Assistant's notifications, with a link to Flightdeck, until you dismiss
   it or Home Assistant restarts. When Home Assistant doesn't say where Flightdeck is, the message still
   comes and says that its link is missing. Every user of your Home Assistant can see it there.
