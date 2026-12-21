@@ -1,5 +1,5 @@
 name: Flightdeck
-version: "0.18.0"
+version: "0.19.0"
 slug: flightdeck
 description: Oversight of your software projects, read from GitHub
 arch:
@@ -17,7 +17,8 @@ ingress: true
 ingress_port: 8099
 panel_icon: mdi:airplane
 panel_title: Flightdeck
-backup: hot
-backup_pre: /usr/bin/flightdeck backup
+# Home Assistant copies /data file by file. Only a stopped app gives one consistent copy of the database and its
+# write-ahead log, and a restore starts from exactly that copy. Flightdeck is away for a few seconds per backup.
+backup: cold
 options: {}
 schema: {}

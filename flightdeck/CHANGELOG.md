@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.19.0
+
+No public notes for this version.
+
 ## 0.18.0
 
 Two new sections and a smarter use of your allowance.
