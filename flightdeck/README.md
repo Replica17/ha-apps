@@ -101,6 +101,7 @@ In Settings, choose a phone that uses the Home Assistant app and save. Nothing i
   it or Home Assistant restarts. When Home Assistant doesn't say where Flightdeck is, the message still
   comes and says that its link is missing. Every user of your Home Assistant can see it there.
 - When Claude's or Codex's week will run out before its reset at the current pace, one message says when.
+  Until 4 January 2027, 00:00 UTC, it adds that Claude gives up to 2x usage, so the forecast can be off.
   When much of the day's Claude usage was wasted, one message that day says on what, and in which project.
   Both need the usage numbers from your Mac.
 - When a project has used 80% of the share of the week you gave it under Usage, one message says so, once per week
