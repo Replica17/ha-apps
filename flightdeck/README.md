@@ -111,7 +111,10 @@ In Settings, choose a phone that uses the Home Assistant app and save. Nothing i
   Both need the usage numbers from your Mac.
 - When a project has used 80% of the share of the week you gave it under Usage, one message says so, once per week
   for Claude and for Codex each. It needs the usage numbers from your Mac too.
-- Tapping a message about one thing opens that thing, and one about usage opens a project with Usage. Any other message opens the Overview.
+- When your Mac starts to use a newer version of a model, one message says from what to what, on which page that rests and
+  how to go back. A newer version that needs your OK or a newer program comes as something that waits on you, also once.
+  Both need the usage numbers from your Mac.
+- Tapping a message about one thing opens that thing, and one about usage opens a project with Usage. One about a model opens Models. Any other message opens the Overview.
 - Nothing comes during the quiet hours. What still waits after them comes in one message.
 - A message names the project and what it needs. It never holds text from a repository.
 
