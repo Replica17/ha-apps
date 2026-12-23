@@ -90,9 +90,9 @@ In Settings, choose a phone that uses the Home Assistant app and save. Nothing i
   one message if it still waits. The same thing is never sent twice.
 - When a message has too many things to list, it names the first ones and counts the rest, such as "And 2 more".
   Everything that waits is on the Overview.
-- When Claude has waited 5 minutes for your permission on your Mac, the message goes out at once and names the
-  project, never the command. It needs live activity from your Mac. While messages are on, Flightdeck asks
-  GitHub every 2 minutes for that, also when nobody has it open.
+- When Claude has waited 5 minutes for your permission on your Mac, the message names the project, never
+  the command. It is a message of its own and waits for nothing else, such as a project that is still being read. It needs live activity from your Mac. While messages are on, Flightdeck asks
+  GitHub every 2 minutes for that, also when nobody has it open, so the message comes 5 to 8 minutes after the question.
 - When the 5 hours or the week of Claude or Codex reset, one message says so. It needs the usage numbers
   that your Mac sends, and follows the same choice as the other messages.
 - A digest can come every day, or when you are home after 2 days or more. It says what waits and what
