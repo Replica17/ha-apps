@@ -122,9 +122,39 @@ In Settings, choose a phone that uses the Home Assistant app and save. Nothing i
   how to go back. A newer version that needs your OK or a newer program comes as something that waits on you, also once.
   Both need the usage numbers from your Mac.
 - Tapping a message about one thing opens that thing, and one about usage opens a project with Usage. One about a model opens Models. Any other message opens the Overview.
+- When every message to your phone failed for an hour, that waits on you on the Overview. Choose the phone again in Settings and send a
+  test message. No message can tell you this, so look here when it stays quiet for long.
+- When the token for the buttons runs out within two weeks, or GitHub rejects it, that waits on you too, with a message.
 - Nothing comes during the quiet hours. What still waits after them comes in one message.
 - A message names the project and what it needs. It never holds text from a repository.
 
-Backups: Home Assistant stops Flightdeck for a few seconds while it backs it up, so that the copy is complete, and then
+## When Flightdeck itself stops
+
+A stopped app sends no message, which looks the same as "nothing waits on you". Set up two things in Home Assistant once:
+
+1. Open Settings, Apps, Flightdeck and turn on "Watchdog". Home Assistant then starts Flightdeck again when it stopped or no longer answers.
+2. Let Home Assistant tell you when that didn't help. Under Settings, Devices & services, Home Assistant Supervisor, open the device Flightdeck and
+   enable its entity "Running". Then make an automation, choose "Edit in YAML" and paste this, with your own phone:
+
+```yaml
+alias: Flightdeck is not running
+triggers:
+  - trigger: state
+    entity_id: binary_sensor.flightdeck_running
+    to: "off"
+    for: "00:15:00"
+actions:
+  - action: notify.mobile_app_your_phone
+    data:
+      title: Flightdeck
+      message: Flightdeck has not been running for 15 minutes, so it sends no messages. Open Settings, Apps, Flightdeck and look at its log.
+mode: single
+```
+
+A backup or an update stops Flightdeck for less than that, so neither gives a message.
+
+## Backups
+
+Home Assistant stops Flightdeck for a few seconds while it backs it up, so that the copy is complete, and then
 starts it again. A restore brings back exactly that moment.
 Password-protect your backups, because they include the encrypted GitHub token and its key.
