@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.24.1
+
+No public notes for this version.
+
 ## 0.23.0
 
 No public notes for this version.

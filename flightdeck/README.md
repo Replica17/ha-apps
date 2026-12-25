@@ -38,7 +38,10 @@ It never writes a picture to the default branch, never overwrites a branch, and 
 again right before each change. When part of what decides a change could not be read, such as the
 milestone issue, its comments, the checks or the design pictures, or when a milestone has two open
 pull requests, it does nothing and says which part it was. Only GitHub's "not found" counts as absent.
-A list that GitHub gives only part of counts as unread. A merge also needs the exact design version
+A list that GitHub gives only part of counts as unread. When a required check could not run, there is a
+Merge button only once the pull request records that you accepted that check missing, by its name. A pull request whose title names no
+milestone, or whose branch isn't named after it, such as the `claude/...` branches of cloud sessions, gets no
+Merge button: merge it on GitHub. A merge also needs the exact design version
 approved, a milestone in the pull request's title, and screenshots that are approved or unchanged.
 An acceptance names the newest merged pull request of the milestone, looked up among all of them.
 GitHub can't limit the token to only these things: whoever has it can change
@@ -79,7 +82,8 @@ no audit by itself: tell Claude to run `/design-review audit`.
 Each pull request of a project with the kit reports a secret scan and a dependency scan among its local
 checks. When the newest merged one reports no passed scans, or the newest scan ran more than 30 days ago
 (by the time in its row, else when its pull request was opened), "Security not checked" shows under
-"Needs a look" for that project. An open pull request without passed scans is not offered for a merge.
+"Needs a look" for that project. A scan of another commit with exactly the same files counts too, but only
+after the merge. An open pull request without passed scans is not offered for a merge.
 Flightdeck runs no scan itself, and paused, completed and archived projects show nothing.
 
 ## Messages on your phone
@@ -100,8 +104,11 @@ In Settings, choose a phone that uses the Home Assistant app and save. Nothing i
   not be read is named, and what it merged meanwhile comes in the next digest, for that project only. The
   digest for coming home is tried again each hour until every project could be read.
 - What already waits when you switch messages on is no news: Flightdeck reads GitHub first, and a project it
-  could not read then sends nothing old once it is read. A merge whose checks could not be read is shown in
-  Flightdeck but not sent, also not in a digest.
+  could not read then sends nothing old once it is read.
+- A merge that Flightdeck can't do now stays on the Overview, and its row says why. That is so when its checks, scope or
+  screenshots could not be read, or its milestone has two open pull requests. The message comes once the merge
+  can go through, and a digest leaves it out until then. When only the name of its branch or title is in the way, the
+  message does come, because you can merge that one on GitHub.
 - Each message is also in Home Assistant's notifications, with a link to Flightdeck, until you dismiss
   it or Home Assistant restarts. When Home Assistant doesn't say where Flightdeck is, the message still
   comes and says that its link is missing. Every user of your Home Assistant can see it there.
