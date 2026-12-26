@@ -100,14 +100,14 @@ In Settings, choose a phone that uses the Home Assistant app and save. Nothing i
 - When the 5 hours or the week of Claude or Codex reset, one message says so. It needs the usage numbers
   that your Mac sends, and follows the same choice as the other messages.
 - A digest can come every day, or when you are home after 2 days or more. It says what waits and what
-  was merged, and is left out when nothing is new. What was sent already is not new. A project that could
-  not be read is named, and what it merged meanwhile comes in the next digest, for that project only. The
+  was merged, and is left out when nothing is new. What was sent already is not new. It says that nothing is waiting
+  on you only when it could read everything and no merge is held up. A project that could not be read, or your Mac, is named, and what it merged meanwhile comes in the next digest, for that project only. The
   digest for coming home is tried again each hour until every project could be read.
 - What already waits when you switch messages on is no news: Flightdeck reads GitHub first, and a project it
   could not read then sends nothing old once it is read.
 - A merge that Flightdeck can't do now stays on the Overview, and its row says why. That is so when its checks, scope or
   screenshots could not be read, or its milestone has two open pull requests. The message comes once the merge
-  can go through, and a digest leaves it out until then. When only the name of its branch or title is in the way, the
+  can go through. Until then a digest only says how many merges can't go through yet. When only the name of its branch or title is in the way, the
   message does come, because you can merge that one on GitHub.
 - Each message is also in Home Assistant's notifications, with a link to Flightdeck, until you dismiss
   it or Home Assistant restarts. When Home Assistant doesn't say where Flightdeck is, the message still
